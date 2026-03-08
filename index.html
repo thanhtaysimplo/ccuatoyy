@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nhân ngày 8-3 chúc Thong 💕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Nickname Button (Easter Egg) -->
+    <button class="nickname-btn" id="nicknameBtn">Nick</button>
+
+    <!-- Background slider -->
+    <div class="background-slide" id="backgroundSlide"></div>
+
+    <!-- Main container -->
+    <div class="container">
+        <div class="content-wrapper">
+            <!-- Card 1 -->
+            <section class="card clickable-card" data-card="1">
+                <div class="card-content">
+                    <div class="card-text">
+                        <h2>💐</h2>
+                        <p>Nhân ngày 8-3 chúc Thong luôn Xinh Đẹp</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Card 2 -->
+            <section class="card clickable-card" data-card="2">
+                <div class="card-content">
+                    <div class="card-text">
+                        <h2>✨</h2>
+                        <p>Luôn là người TRẺ</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Card 3 -->
+            <section class="card clickable-card" data-card="3">
+                <div class="card-content">
+                    <div class="card-text">
+                        <h2>💪</h2>
+                        <p>Chăm sóc bản thân tốt hơn</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Card 4 -->
+            <section class="card clickable-card" data-card="4">
+                <div class="card-content">
+                    <div class="card-text">
+                        <h2>🌹</h2>
+                        <p>Hãy luôn rực rõ như hoa Hồng đỏ</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Card 5 - Surprise Card (Hidden initially) -->
+            <!-- Card 5 - Surprise Card (Hidden initially) -->
+<section class="card clickable-card" data-card="5" id="surpriseCard" style="display: none;">
+    <div class="card-content">
+        <div class="card-text">
+            <h2>💖</h2>
+            <p>Từ tận đáy lòng tôi yêu em</p>
+        </div>
+    </div>
+</section>
+
+    <!-- Easter Egg Modal -->
+    <div class="modal" id="easterModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>🎉 Bí Mật Đã Mở Khóa! 🎉</h2>
+            <p>Chúc mừng bạn đã tìm thấy easter egg!</p>
+            <div class="easter-egg-content">
+                <p>Bạn biết không, những cô gái xinh đẹp luôn biết rằng:</p>
+                <ul>
+                    <li>✨ Vẻ đẹp không chỉ là ngoài mặt</li>
+                    <li>💖 Nụ cười là thứ đẹp nhất</li>
+                    <li>🌟 Hãy là phiên bản tốt nhất của chính mình</li>
+                    <li>💪 Cự nổ lực hôm nay, thành công ngày mai</li>
+                    <li>🎯 Thong luôn là một cô gái phi thường! 🌹</li>
+                </ul>
+            </div>
+            <button class="close-btn" id="closeBtn">Đóng</button>
+        </div>
+    </div>
+
+    <!-- Don't Press Button -->
+    <button class="dont-press-btn" id="dontPressBtn">⚠️ đừng bấm vào đây!!!! ⚠️</button>
+
+    <!-- Modal for Don't Press Button -->
+    <div class="modal-dont-press" id="dontPressModal">
+        <div class="modal-dont-press-content">
+            <span class="close" id="closeDontPressModal">&times;</span>
+            <h2 id="dontPressTitle">😭</h2>
+            <p id="dontPressText">đừng bấm mà 😭</p>
+            <img id="dontPressImage" src="" alt="" class="flower-image" style="display: none;">
+            <button class="close-btn" id="closeDontPressBtn">Đóng</button>
+        </div>
+    </div>
+
+    <!-- Modal for Card Details -->
+    <div class="modal-card-detail" id="cardDetailModal">
+        <div class="modal-card-detail-content">
+            <span class="close" id="closeCardDetailModal">&times;</span>
+            <h2 id="cardDetailEmoji"></h2>
+            <h3 id="cardDetailTitle"></h3>
+            <p id="cardDetailText"></p>
+            <button class="close-btn" id="closeCardDetailBtn">Đóng</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
